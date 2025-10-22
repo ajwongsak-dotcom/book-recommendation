@@ -1,0 +1,219 @@
+.bg-box {
+  background-color: #FBF9F2;
+}
+
+.text-color-pink {
+  color: #dd4d82;
+}
+
+.text-color-orange {
+  color: #dc653d;
+}
+
+.div-box {
+  color: #FFE4D6;
+  border: 2px;
+}
+
+.bg-cream {
+  background-color: #FFF8E1;
+}
+
+.text-color-blue {
+  color: #1f2f7e;
+}
+
+.style {
+  font-family: 'Mali', sans-serif;
+}
+
+.itim-style {
+  font-family: 'Itim', cursive;
+}
+
+.sriracha-style {
+  font-family: 'Sriracha', cursive;
+}
+
+.custom-navbar {
+  background-color: #ffccbc; /* สีพื้นหลังนุ่ม ๆ เหลืองพาสเทล */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* เงาบาง ๆ ให้มีมิติ */
+}
+
+.custom-navbar .nav-link {
+  color: #5A5A5A; /* สีตัวอักษรเทาเข้มนิด ๆ */
+  font-family: "Itim", cursive; /* ฟอนต์น่ารัก ๆ เหมือนในเว็บพรีม */
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #E87A90; /* ชมพูพีชเมื่อ hover */
+}
+
+.custom-navbar .navbar-brand img {
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.2)); /* เพิ่มเงาเล็กน้อยให้โลโก้ */
+}
+
+/* ==================================== */
+/* CUSTOME CSS: ปรับขนาด Accordion ให้เล็กลง */
+/* ==================================== */
+
+.accordion-button {
+    /* ลด Padding แนวตั้ง (บน-ล่าง) เพื่อลดความสูงของหัวข้อให้กระชับขึ้น */
+    padding-top: 0.75rem !important; 
+    padding-bottom: 0.75rem !important;
+    
+    /* ลดขนาดตัวอักษรของหัวข้อลงเล็กน้อย (0.95rem น้อยกว่าขนาดปกติ 1rem) */
+    font-size: 0.95rem; 
+}
+
+.accordion-body {
+    /* ลดขนาดตัวอักษรเนื้อหาให้เข้ากับหัวข้อที่เล็กลง */
+    font-size: 0.95rem; 
+    
+    /* (ทางเลือก) ปรับลด Padding ภายในเนื้อหาให้กระชับขึ้น */
+    padding: 1rem 1.25rem; 
+}
+
+/* ==================================== */
+/* CUSTOME CSS: เปลี่ยนสี Accordion ให้เข้ากับธีม */
+/* ==================================== */
+
+/* 1. สีพื้นหลังของหัวข้อที่ปิดอยู่ (Collapsed) */
+.accordion-button {
+    /* ใช้สีพื้นหลังที่อ่อนลงมาก (เช่น ขาวนวล/ครีมอ่อน) */
+    background-color: #FFFDF9; 
+    /* สีข้อความ (เช่น น้ำตาลเข้ม/เทาเข้ม) */
+    color: #4E342E; 
+    /* ลบขอบเงาออกจากปุ่มเมื่อไม่ได้เน้น (focus) */
+    box-shadow: none; 
+}
+
+/* 2. สีพื้นหลังของหัวข้อที่เปิดอยู่ (Active/Expanded) */
+.accordion-button:not(.collapsed) {
+    /* ใช้สีพาสเทลอ่อนๆ (เช่น ชมพูอมส้มอ่อน หรือ ฟ้าอมเขียวอ่อน) */
+    background-color: #FFCCBC; /* สีชมพูอมส้มอ่อน */
+    /* background-color: #B2DFDB; /* หรือใช้สีฟ้าอมเขียวอ่อน */
+    /* สีข้อความเปลี่ยนเป็นสีที่เข้มขึ้น */
+    color: #4E342E; 
+    /* ลบขอบเงาออก */
+    box-shadow: none; 
+}
+
+/* 3. สีพื้นหลังเมื่อวางเมาส์เหนือหัวข้อ (Hover) */
+.accordion-button:not(.collapsed):hover,
+.accordion-button:hover {
+    /* ทำให้สีสว่างขึ้นเล็กน้อยเมื่อมีเมาส์มาวาง */
+    background-color: #F8BBD0; /* สีชมพูอ่อนกว่าเดิมนิดหน่อย */
+}
+
+/* 4. สีพื้นหลังของเนื้อหา (Accordion Body) */
+.accordion-body {
+    /* ใช้สีพื้นหลังที่อ่อนกว่าสีหัวข้อที่เปิด */
+    background-color: #FFF5F4; /* สีพีชอ่อนมากๆ */
+    color: #424242; /* สีข้อความเทาเข้ม */
+}
+
+/* 5. ปรับเส้นขอบ (Border) */
+.accordion-item {
+    /* ทำให้เส้นขอบดูนุ่มนวล ไม่ใช่สีดำเข้ม */
+    border: 1px solid #E0E0E0; 
+    /* ลบมุมด้านล่างของ Accordion Item ที่ปิดอยู่ */
+    border-bottom: 0;
+}
+
+/* 6. ปรับเส้นขอบโค้งมน (Radius) */
+.accordion-item:last-child {
+    border-bottom-right-radius: var(--bs-accordion-border-radius);
+    border-bottom-left-radius: var(--bs-accordion-border-radius);
+}
+.accordion-item:last-child .accordion-body {
+    border-bottom-right-radius: var(--bs-accordion-border-radius);
+    border-bottom-left-radius: var(--bs-accordion-border-radius);
+}
+ 
+/* CSS สำหรับย่อความสูงของ Carousel */
+
+.carousel-inner {
+    /* กำหนดความสูงสูงสุดที่ต้องการ เช่น 450px */
+    max-height: 450px; 
+    /* (ทางเลือก) เพิ่มขอบโค้งมนให้ Carousel ดูสวยขึ้น */
+    border-radius: 0.5rem; 
+}
+
+.carousel-item img {
+    /* ทำให้ภาพมีความสูงเท่ากับ max-height ที่กำหนด */
+    height: 450px; 
+    /* object-fit: cover; จะทำให้ภาพถูกครอบตัด (crop) เพื่อให้เต็มพื้นที่โดยไม่ผิดสัดส่วน */
+    object-fit: cover; 
+}
+
+/* สำหรับหน้าจอขนาดเล็กถึงกลาง (เช่น 768px ลงไป) */
+@media (max-width: 992px) { /* ใช้ 992px เป็นจุดแบ่งสำหรับจอ Tablet/Medium */
+
+    /* 1. สั่งให้กล่องเหลืองเปลี่ยนจากแนวนอน (row) เป็นแนวตั้ง (column) */
+    .mx-5 {
+        flex-direction: column; /* เรียงจากบนลงล่าง */
+        padding: 40px 20px !important; /* ลด padding เพื่อให้ไม่ล้นจอ */
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+    }
+
+    /* 2. สลับตำแหน่ง: ให้ปกหนังสือขึ้นก่อนข้อความ */
+    .mx-5 > div:nth-child(1) { /* ข้อความคำคม (div แรกในกรอบเหลือง) */
+        order: 2; /* สั่งให้ไปอยู่ลำดับที่ 2 */
+        padding-top: 20px; /* เพิ่มช่องว่างระหว่างรูปกับข้อความ */
+    }
+
+    .mx-5 > div:nth-child(2) { /* ปกหนังสือ (div ที่สองในกรอบเหลือง) */
+        order: 1; /* สั่งให้ไปอยู่ลำดับที่ 1 */
+    }
+
+    /* 3. ลดขนาดฟอนต์ของข้อความคำคม */
+    .sriracha-style p {
+        font-size: 20px !important; /* ลดขนาดฟอนต์ให้เล็กลง */
+        line-height: 1.5 !important;
+    }
+
+    /* 4. ปรับขนาดรูปให้เล็กลงนิดหน่อย */
+    .mx-5 img {
+        width: 200px !important; /* ปรับขนาดรูปให้เหมาะกับมือถือ */
+    }
+}
+
+/* เลือก class ของปุ่ม 'to-top-button' */
+.to-top-button {
+    /* 1. ตำแหน่ง: ให้ลอยอยู่ขวา-ล่างของหน้าจอ */
+    position: fixed; /* สำคัญ: ต้องมีเพื่อให้ปุ่มลอยตามจอ */
+    right: 20px;     /* ห่างจากขอบขวา 20px */
+    bottom: 20px;    /* ห่างจากขอบล่าง 20px */
+    z-index: 9999;   /* ให้ปุ่มอยู่บนสุด */
+
+    /* 2. สร้างกรอบ/พื้นหลัง */
+    background-color: #5d3f6a; /* สีพื้นหลัง (สามารถเปลี่ยนเป็นสีอื่นได้) */
+    color: white; /* สีของตัวอักษรและลูกศร */
+    border-radius: 8px; /* ทำให้มีขอบมน (ถ้าอยากได้วงกลมใช้ 50%) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* เพิ่มเงา */
+    cursor: pointer;
+    text-decoration: none; /* ลบเส้นใต้ถ้าเป็นลิงก์ */
+    
+    /* 3. ทำให้ปุ่มใหญ่ขึ้น */
+    padding: 10px 15px; /* เพิ่ม padding เพื่อขยายขนาดปุ่ม */
+    display: flex;      /* ใช้ flex เพื่อจัดเรียงลูกศร/ข้อความ */
+    align-items: center;
+    justify-content: center;
+}
+
+/* 4. ควบคุมขนาดของลูกศร (ถ้าลูกศรมี class แยก) */
+.to-top-button .arrow-up {
+    font-size: 20px; /* ทำให้ลูกศรใหญ่ขึ้น */
+    margin-right: 5px; /* เพิ่มช่องว่างระหว่างลูกศรกับคำว่า "Top" */
+    line-height: 1; /* ช่วยจัดให้อยู่กลาง */
+}
+
+/* 5. ควบคุมขนาดของคำว่า "Top" (ถ้ามี class แยก) */
+.to-top-button .text {
+    font-size: 16px; /* ขนาดของคำว่า "Top" */
+    font-weight: bold;
+}
+
